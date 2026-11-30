@@ -2,6 +2,10 @@
 
 基于 [fantasy](https://github.com/charmbracelet/fantasy)（v0.48.2）的 Go agent 运行时：ReAct 主循环、按会话串行的 Runner、与协议无关的事件流、AG-UI 翻译、MCP 适配。
 
+```
+go get github.com/ymic-ai/agentloop
+```
+
 使用方只需要做三件事：
 
 1. 用 fantasy 的方式定义 tool（`fantasy.AgentTool`），或者用 `mcptool` 把 MCP server 的 tool 接进来；
@@ -107,3 +111,11 @@ type History interface {
 go test ./...
 AGENTLOOP_TEST_LLM="baseURL|key|model" go test ./session -run Live -v   # openai-compat 真模型 + 内存 Store + 本地 MCP
 ```
+
+## Go SDK（子进程版）
+
+`sdk/` 是独立的 Go module（`github.com/ymic-ai/agentloop-sdk`），内嵌各平台预编译的 `agentloopd`（`cmd/agentloopd`，实现在 `internal/daemon`），每个会话启动一个 `agentloopd` 子进程，经 stdin/stdout 交换 JSON 行。适合不想引入 fantasy 等依赖、只要内存会话加远程 MCP 的场景；要自定义 `Store`、Go tool，直接用本库。`scripts/build-sdk.sh` 编出各平台的二进制后，把 `sdk/` 整个目录同步到 `github.com/ymic-ai/agentloop-sdk` 发布，发版流程和协议见 [`sdk/README.md`](sdk/README.md)。
+
+## 许可证
+
+[Apache-2.0](LICENSE)。`loop` 的部分代码改自 [fantasy](https://github.com/charmbracelet/fantasy)（Apache-2.0），见 [NOTICE](NOTICE)。

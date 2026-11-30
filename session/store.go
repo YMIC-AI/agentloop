@@ -4,7 +4,7 @@ import (
 	"context"
 
 	"charm.land/fantasy"
-	"ymic/agentloop/loop"
+	"github.com/ymic-ai/agentloop/loop"
 )
 
 // Store 是会话的持久化，与存储介质无关；同一会话的调用由 Runner 串行发出。

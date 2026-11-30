@@ -15,7 +15,7 @@ import (
 
 	"charm.land/fantasy"
 	"github.com/modelcontextprotocol/go-sdk/mcp"
-	"ymic/agentloop/loop"
+	"github.com/ymic-ai/agentloop/loop"
 )
 
 type addIn struct {

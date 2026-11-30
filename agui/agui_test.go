@@ -7,8 +7,8 @@ import (
 	"time"
 
 	"charm.land/fantasy"
-	"ymic/agentloop/loop"
-	"ymic/agentloop/session"
+	"github.com/ymic-ai/agentloop/loop"
+	"github.com/ymic-ai/agentloop/session"
 )
 
 func ev(run string, typ loop.EventType, f func(*session.Event)) session.Event {

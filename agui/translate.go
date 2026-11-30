@@ -4,8 +4,8 @@ import (
 	"strings"
 
 	"charm.land/fantasy"
-	"ymic/agentloop/loop"
-	"ymic/agentloop/session"
+	"github.com/ymic-ai/agentloop/loop"
+	"github.com/ymic-ai/agentloop/session"
 )
 
 // Translator 把一个会话的事件流翻译成 AG-UI 事件，每条连接一个，不并发调用。

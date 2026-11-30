@@ -10,7 +10,7 @@ import (
 	"strings"
 
 	"charm.land/fantasy"
-	"ymic/agentloop/loop"
+	"github.com/ymic-ai/agentloop/loop"
 )
 
 const MaxClientTools = 64

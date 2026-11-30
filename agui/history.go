@@ -7,8 +7,8 @@ import (
 	"strings"
 
 	"charm.land/fantasy"
-	"ymic/agentloop/loop"
-	"ymic/agentloop/session"
+	"github.com/ymic-ai/agentloop/loop"
+	"github.com/ymic-ai/agentloop/session"
 )
 
 // HistoryPage 是一页历史，可直接 JSON 编码给前端；Before 原样带回取更早的一页。

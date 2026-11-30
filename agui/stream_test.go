@@ -9,9 +9,9 @@ import (
 	"time"
 
 	"charm.land/fantasy"
-	"ymic/agentloop/internal/memstore"
-	"ymic/agentloop/loop"
-	"ymic/agentloop/session"
+	"github.com/ymic-ai/agentloop/internal/memstore"
+	"github.com/ymic-ai/agentloop/loop"
+	"github.com/ymic-ai/agentloop/session"
 )
 
 // textModel 每次回一段固定文本，gate 非空时等它放行。

@@ -6,8 +6,8 @@ import (
 	"iter"
 	"time"
 
-	"ymic/agentloop/loop"
-	"ymic/agentloop/session"
+	"github.com/ymic-ai/agentloop/loop"
+	"github.com/ymic-ai/agentloop/session"
 )
 
 // DefaultKeepAlive 是 Follower.Run 没有事件时给出心跳的间隔。

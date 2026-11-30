@@ -14,11 +14,11 @@ import (
 	"charm.land/fantasy"
 	"charm.land/fantasy/providers/openaicompat"
 	"github.com/modelcontextprotocol/go-sdk/mcp"
-	"ymic/agentloop/agui"
-	"ymic/agentloop/internal/memstore"
-	"ymic/agentloop/loop"
-	"ymic/agentloop/mcptool"
-	"ymic/agentloop/session"
+	"github.com/ymic-ai/agentloop/agui"
+	"github.com/ymic-ai/agentloop/internal/memstore"
+	"github.com/ymic-ai/agentloop/loop"
+	"github.com/ymic-ai/agentloop/mcptool"
+	"github.com/ymic-ai/agentloop/session"
 )
 
 // AGENTLOOP_TEST_LLM="baseURL|key|model"（openai-compat）：真模型 + 内存 Store + 本地 MCP server，

@@ -9,8 +9,8 @@ import (
 	"time"
 
 	"charm.land/fantasy"
-	"ymic/agentloop/internal/memstore"
-	"ymic/agentloop/loop"
+	"github.com/ymic-ai/agentloop/internal/memstore"
+	"github.com/ymic-ai/agentloop/loop"
 )
 
 type memStore struct {

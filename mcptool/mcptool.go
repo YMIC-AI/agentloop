@@ -16,7 +16,7 @@ import (
 
 	"charm.land/fantasy"
 	"github.com/modelcontextprotocol/go-sdk/mcp"
-	"ymic/agentloop/loop"
+	"github.com/ymic-ai/agentloop/loop"
 )
 
 // Conn 是一个 MCP 会话；progress 按 token 把进度通知路由回发起调用的 ctx。

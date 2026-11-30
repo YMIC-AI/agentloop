@@ -8,7 +8,7 @@ import (
 	"sync"
 
 	"charm.land/fantasy"
-	"ymic/agentloop/loop"
+	"github.com/ymic-ai/agentloop/loop"
 )
 
 type Store struct {

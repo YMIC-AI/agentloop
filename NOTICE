@@ -1,0 +1,6 @@
+agentloop
+Copyright 2026 YMIC-AI
+
+Parts of the loop package are derived from fantasy
+(https://github.com/charmbracelet/fantasy), Copyright Charmbracelet, Inc.,
+licensed under the Apache License, Version 2.0.
