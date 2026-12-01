@@ -20,6 +20,7 @@ go get github.com/ymic-ai/agentloop
 | `session` | `Runner`：每个会话一个队列，空闲即起 Run，忙时排队、每步前并入；打断、软/硬取消、24h 去重、命令（`/new` `/interrupt` `/compact`）、通知、事件广播；持久化走 `Store` |
 | `agui` | AG-UI 协议的三块：输入（`RunAgentInput` → 用户消息、工具结果、客户端工具）、历史（`History` 分页取原始消息转 AG-UI 消息）、流式（`Translator` 翻译会话事件，`Follower` 跟一次 Run 到结束，`SSE` 编码）；事件是类型化的 struct；规则由 `Codec` 定制 |
 | `mcptool` | MCP 会话（`Connect` 支持任意 transport，`ConnectHTTP` 即 Streamable HTTP）、`Pool`（按需建连、断开重建、tools/list 缓存）、把 MCP tool 适配成 `fantasy.AgentTool`（进度、`_meta`、超时、会话失效重试、图片） |
+| `fstool` | 文件工具的执行部分：`View` `ViewImage` `Write` `MultiEdit` `LS` `Glob` `Grep`。路径支持相对 cwd、`~`、`WorkAlias`（如把 `/work` 映射到 cwd）、Windows 上 Git Bash 的 `/c/` 写法；识别 UTF-8 BOM、UTF-16、GBK，写回保持原编码；打开前防 FIFO 阻塞；`Fresh` 核对写前是否看过、之后有没有被改；参数 struct 带 json 与 description，可直接用作 tool 的入参 |
 
 ## 快速上手
 
